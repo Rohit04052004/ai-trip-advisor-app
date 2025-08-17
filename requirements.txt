@@ -1,0 +1,7 @@
+crewai
+streamlit
+langchain-ollama
+langchain-community
+langchain_huggingface
+sentence-transformers
+einops
